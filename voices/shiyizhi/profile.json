@@ -1,0 +1,61 @@
+{
+  "name": "时忆栀",
+  "status": "available",
+  "reference": "reference.wav",
+  "sha256": "50cf9bcbb68a5d0ad5ed7c31f58ccb23eb0d73e0144359d38a726636626c2ae9",
+  "audio": {
+    "seconds": 10.5,
+    "rate": 16000,
+    "channels": 1,
+    "codec": "pcm_s16le",
+    "lufs": -16.32,
+    "dbtp": -2.16
+  },
+  "preprocess": {
+    "highpass_hz": 70,
+    "target_lufs": -16,
+    "source": "video",
+    "separated": false,
+    "background_gap_estimate_db": 14.0
+  },
+  "segments": [
+    {
+      "start_s": 4.05,
+      "end_s": 5.95,
+      "source_caption": "每个人都困在自己的境遇里"
+    },
+    {
+      "start_s": 12.2,
+      "end_s": 14.25,
+      "source_caption": "他做出忠于自己的选择"
+    },
+    {
+      "start_s": 15.2,
+      "end_s": 16.9,
+      "source_caption": "更利于自己的决定"
+    },
+    {
+      "start_s": 45.2,
+      "end_s": 47.25,
+      "source_caption": "人人都有属于自己的课题"
+    },
+    {
+      "start_s": 48.15,
+      "end_s": 50.95,
+      "source_caption": "他有权利优先选择对自己合适的路"
+    }
+  ],
+  "default_style": "tutorial",
+  "styles": {
+    "tutorial": "自然、温柔、清楚，普通话标准，教程讲解感，语速适中，句间停顿短而自然，不要一字一顿，音量正常，不要背景音乐，数字读准确。",
+    "narration": "平静、温柔、克制，带一点忧伤感，语速偏慢，停顿自然连贯，普通话清楚，近距离轻声旁白，音量正常，不要背景音乐。"
+  },
+  "generation": {
+    "mode": "controllable",
+    "cfg": 2.0,
+    "use_prompt_text": false,
+    "prompt_text": "",
+    "do_normalize": false,
+    "denoise": true
+  }
+}

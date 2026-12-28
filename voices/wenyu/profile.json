@@ -1,0 +1,44 @@
+{
+  "name": "温御",
+  "status": "available",
+  "reference": "reference.wav",
+  "sha256": "9dce17f5cc3c6ac235f479173067a6994c40c5a3a22c8f2671fa382cba6f481d",
+  "original_record": {
+    "seconds": 15,
+    "rate": 16000,
+    "channels": 1,
+    "lufs": -21.42,
+    "dbtp": -0.95
+  },
+  "preprocess": {
+    "highpass_hz": 70,
+    "target_lufs": -16,
+    "gain_db": 6.3,
+    "limiter": 0.78,
+    "attack_ms": 5,
+    "release_ms": 60,
+    "separated": false,
+    "ffmpeg_filter": "highpass=f=70,aresample=192000,volume=6.3dB,alimiter=limit=0.78:attack=5:release=60:level=0:latency=1"
+  },
+  "default_style": "explain",
+  "styles": {
+    "explain": "自然、温柔、成熟，普通话清楚，正常音量，近似一对一讲解。",
+    "soft": "非常温柔、宠溺、成熟，语气连贯流畅，句与句之间停顿短而自然，不要一字一顿，不要强势，普通话清楚，近距离轻声说话，音量正常。"
+  },
+  "generation": {
+    "mode": "controllable",
+    "cfg": 2.0,
+    "use_prompt_text": false,
+    "prompt_text": "",
+    "do_normalize": false,
+    "denoise": true
+  },
+  "audio": {
+    "seconds": 15.0,
+    "rate": 16000,
+    "channels": 1,
+    "codec": "pcm_s16le",
+    "lufs": -16.06,
+    "dbtp": -2.13
+  }
+}

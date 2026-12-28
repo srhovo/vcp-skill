@@ -27,3 +27,7 @@ __pycache__/
 *.py[cod]
 .venv/
 .DS_Store
+
+# Only the two approved references are tracked.
+!voices/shiyizhi/reference.wav
+!voices/wenyu/reference.wav
