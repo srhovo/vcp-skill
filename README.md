@@ -2,7 +2,7 @@
 
 从一段授权录音或带配乐的视频，到一条可以对画面的中文旁白。这里保留用过的参数、踩过的坑和本地检查工具，方便下次换稿时只重做需要改的部分。
 
-[给 AI 的执行步骤](SKILL.md) · [完整经验与案例](docs/handbook.md) · [命令和故障处理](docs/commands.md) · [试读稿](examples/pilot.txt) · [任务记录模板](examples/record.md)
+[Fish Audio 主方案](docs/fish-audio.md) · [给 AI 的执行步骤](SKILL.md) · [完整经验与案例](docs/handbook.md) · [命令和故障处理](docs/commands.md) · [试读稿](examples/pilot.txt) · [任务记录模板](examples/record.md)
 
 ## 下次直接复制给 AI
 
