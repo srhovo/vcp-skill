@@ -7,7 +7,7 @@ description: 中文克隆配音：主方案 Fish Audio（s2.1-pro-free 日常快
 
 ## 0. 方案选择（先读）
 
-- **主方案 Fish Audio**：见 [docs/fish-audio.md](docs/fish-audio.md)。日常快速用 s2.1-pro-free（约1.7秒/句，免费），高质量不赶时间用 s3-pro-free（约48–50秒/句，免费，音质更好）。时忆栀声线已建好，reference_id 与 API Key 在私有仓库 key-api/key-skill 取，不要写进公开仓库。
+- **主方案 Fish Audio**：见 [docs/fish-audio.md](docs/fish-audio.md)。日常快速用 s2.1-pro-free（约1.7秒/句，免费），高质量不赶时间用 s3-pro-free（约48–50秒/句，免费，音质更好）。时忆栀声线已建好，reference_id 与 API Key 在私有仓库 key-skill 取，不要写进公开仓库。
 - **替补方案 VoxCPM**：Fish 不可用或需离线时，按下面第 1–4 节执行。
 
 仓库根目录为命令工作目录。先读当前任务需要的一个音色档案和下面的短流程。详细参数与排错按需打开，避免每次重复加载整份手册。
