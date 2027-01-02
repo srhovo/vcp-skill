@@ -1,6 +1,6 @@
 ---
 name: vcp-skill
-description: 中文克隆配音：主方案 Fish Audio（s2.1-pro-free 日常快速、s3-pro-free 高质量），替补方案 VoxCPM。适用于时忆栀/温御声线、试读、旁白、教程配音、口播稿与整轨时序。适用于从带配乐视频选择参考音、复用时忆栀或温御参数、改写口播稿、处理爆破声、核对 SRT 与整轨时序。
+description: 中文克隆配音：主方案 Fish Audio（s2.1-pro-free 日常快速、s3-pro-free 高质量），替补方案 VoxCPM。适用于时忆栀/温御/Yu声线、试读、旁白、教程配音、口播稿与整轨时序。适用于从带配乐视频选择参考音、复用时忆栀或温御参数、改写口播稿、处理爆破声、核对 SRT 与整轨时序。
 ---
 
 # 中文配音执行步骤
@@ -15,7 +15,8 @@ description: 中文克隆配音：主方案 Fish Audio（s2.1-pro-free 日常快
 ## 1. 确定参考音和去向
 
 - 指定时忆栀时，用 [时忆栀档案](voices/shiyizhi/profile.json) 和 [配套 WAV](voices/shiyizhi/reference.wav)。默认 `tutorial`，文艺旁白切换 `narration`。保留原有的非分离参考音作为对照。
-- 指定温御时，读取[温御档案](voices/wenyu/profile.json)。使用[配套 WAV](voices/wenyu/reference.wav)，默认 `explain`，连贯轻声切换 `soft`。两份内置样本均已处理，直接以原文件作为参考音。不要相互替代。
+- 指定温御时，读取[温御档案](voices/wenyu/profile.json)。使用[配套 WAV](voices/wenyu/reference.wav)，默认 `explain`，连贯轻声切换 `soft`。
+- 指定 Yu（演示配音）时，读取[Yu 档案](voices/yu/profile.json)，使用[配套 WAV](voices/yu/reference.wav)，默认 `demo` 聊天式口播；Fish 生成全程 s3-pro-free，先做含金额试听确认再整轨。内置样本均已处理，直接以原文件作为参考音，不要相互替代。录屏配音全流程见 [docs/case-ccm01-demo.md](docs/case-ccm01-demo.md)。
 - 新音色选择 5 至 15 秒稳定单人语音。带配乐先看[手册第 2 节](docs/handbook.md)，优先试最少处理的一版。
 - 确认用户有权使用该声音。记录用途和本次允许的接收方。公开下载样本、历史同意和程序参数均不能代替本次上传许可。若尚未允许送至 OpenBMB 演示站点，只执行本地步骤，不上传参考音、文本或控制指令。不要自行切换服务。
 - 将工作稿、录音、生成结果与授权记录放在 `private/` 下，不提交至公开 Git。

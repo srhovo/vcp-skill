@@ -28,6 +28,8 @@ __pycache__/
 .venv/
 .DS_Store
 
-# Only the two approved references are tracked.
+# Only the approved references and acceptance samples are tracked.
 !voices/shiyizhi/reference.wav
 !voices/wenyu/reference.wav
+!voices/yu/reference.wav
+!voices/yu/sample-pilot.mp3

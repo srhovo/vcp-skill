@@ -16,6 +16,7 @@
 | --- | --- | --- |
 | [时忆栀](voices/shiyizhi/README.md) | [10.50 秒参考音 WAV](https://raw.githubusercontent.com/srhovo/vcp-skill/main/voices/shiyizhi/reference.wav)、原句、五个切点、教程与文艺旁白指令 | 传入 `--voice shiyizhi` 即可读取样本和默认指令 |
 | [温御](voices/wenyu/README.md) | [15 秒参考音 WAV](https://raw.githubusercontent.com/srhovo/vcp-skill/main/voices/wenyu/reference.wav)、讲解与轻声指令、补录说明 | 传入 `--voice wenyu` 使用讲解，追加 `--style soft` 切换轻声 |
+| [Yu·温御演示配音](voices/yu/README.md) | [20.4 秒参考音 WAV](https://raw.githubusercontent.com/srhovo/vcp-skill/main/voices/yu/reference.wav)、验收试听样本、演示口播指令 | Fish 私有声线，s3-pro-free 整轨，案例见 docs/case-ccm01-demo.md |
 
 ## 哪些文件值得留下
 
